@@ -1,0 +1,54 @@
+{
+  "data": {
+    "users": {
+      "62882001935917@s.whatsapp.net": {
+        "limit": null,
+        "balance": 1000,
+        "exp": 294,
+        "level": 1
+      },
+      "628814568704@s.whatsapp.net": {
+        "limit": null,
+        "balance": 1000,
+        "exp": 0,
+        "level": 1
+      },
+      "6282280269386@s.whatsapp.net": {
+        "limit": 30,
+        "balance": 100,
+        "exp": 150,
+        "level": 1
+      },
+      "197586212384885@lid": {
+        "limit": 29,
+        "balance": 157,
+        "exp": 15,
+        "level": 1
+      },
+      "6283168516584@s.whatsapp.net": {
+        "limit": 27,
+        "balance": 100,
+        "exp": 135,
+        "level": 1
+      },
+      "6285167248411@s.whatsapp.net": {
+        "limit": 30,
+        "balance": 100,
+        "exp": 6,
+        "level": 1
+      },
+      "6283845989155@s.whatsapp.net": {
+        "limit": 30,
+        "balance": 100,
+        "exp": 3,
+        "level": 1
+      },
+      "6287848380571@s.whatsapp.net": {
+        "limit": 28,
+        "balance": 100,
+        "exp": 9,
+        "level": 1
+      }
+    }
+  }
+}
